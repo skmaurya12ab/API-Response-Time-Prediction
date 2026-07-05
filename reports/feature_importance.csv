@@ -1,0 +1,16 @@
+feature,importance
+is_heavy_endpoint,97.92353192791394
+api_endpoint_category_file_upload,54.75851645111158
+api_endpoint_category_health_check,48.71783176362414
+api_endpoint_category_auth,29.603464137120007
+api_endpoint_category_read,24.616854785645153
+server_load,16.538928149537078
+cpu_usage_percent,13.920385652002453
+network_latency_ms,13.012755072866971
+db_query_time_ms,10.116444200278835
+resource_pressure_index,8.637801661593763
+disk_io_percent,6.825083938638082
+api_endpoint_category_search,4.808231884182476
+thread_count,2.910721801545021
+effective_db_time_ms,2.1864506874587972
+server_region_us-west,1.5206300460958795

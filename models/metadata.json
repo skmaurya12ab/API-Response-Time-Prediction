@@ -1,0 +1,17 @@
+{
+  "best_model_name": "Linear Regression",
+  "uses_scaling": true,
+  "performance_thresholds_ms": {
+    "excellent_below": 123.6,
+    "good_below": 169.8,
+    "moderate_below": 232.2,
+    "slow_below": 331.0
+  },
+  "test_set_metrics": {
+    "Model": "Linear Regression",
+    "MAE": 27.620305547475763,
+    "MSE": 1350.674447709717,
+    "RMSE": 36.75152306653041,
+    "R2": 0.8256285020908586
+  }
+}
