@@ -214,23 +214,6 @@ database time, resource pressure (CPU/memory), and network latency.
 All diagnostic plots — actual vs. predicted, residuals, error
 distribution, and feature importance — are saved in `images/`.
 
-## 10. Future Improvements
-
-- Swap in real production log data once available, and re-validate
-  which model wins (the linear/ensemble result above is specific to
-  this dataset's structure).
-- Add time-series aware validation (e.g. walk-forward splits) if the
-  system is deployed for online monitoring, since request patterns
-  drift over time.
-- Wrap `app/predict_cli.py`'s logic in a small FastAPI service for
-  real-time inference instead of a CLI loop.
-- Add hyperparameter tuning (`GridSearchCV` / `RandomizedSearchCV`) for
-  the ensemble models — this project intentionally used modest,
-  representative hyperparameters to keep training fast and the
-  comparison fair.
-- Track model performance over time and retrain on a schedule as
-  traffic patterns evolve (basic MLOps monitoring loop).
-
 ---
 
 *Reproducibility note: every random process in this project (data
